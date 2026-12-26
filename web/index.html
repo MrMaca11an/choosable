@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f7f4ed"><meta name="description" content="Choosable — спокойный выбор ужина"><title>Choosable — выбрать легче</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"><link rel="icon" href="assets/icon-192.png">
+<script src="https://telegram.org/js/telegram-web-app.js" defer></script><script src="config.js" defer></script><script type="module" src="app.js"></script>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar"><a class="brand" href="#home" aria-label="Choosable"><span class="brandmark">c<span>.</span></span>choosable<span class="branddot">.</span></a>
+<nav class="nav" aria-label="Навигация"><button data-page="home" class="active"><span>⌂</span> Сегодня</button><button data-page="catalog"><span>◉</span> Блюда</button><button data-page="profile"><span>♡</span> Мой вкус</button><button data-page="history"><span>↺</span> История</button></nav>
+<div class="asidebottom"><p>Маленькие решения.<br>Больше времени для себя.</p><button data-page="sync" class="quiet">↗ Синхронизация</button></div></aside>
+<main><header class="top"><div><span class="mobile-logo">choosable.</span><span id="breadcrumb">Сегодня</span></div><button class="avatar" data-page="profile" aria-label="Мой вкус">♡</button></header><section id="view" aria-live="polite"><p>Загружаем идеи…</p></section><footer>Choosable <span>·</span> <button data-page="about">О фотографиях и данных</button></footer></main>
+</div><div id="toast" role="status" hidden></div><dialog id="detail"></dialog>
+</body></html>

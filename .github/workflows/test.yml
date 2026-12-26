@@ -8,4 +8,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m unittest discover -s tests
+      - run: pip install -r requirements.txt httpx
+      - run: python -m unittest discover -s tests -v
+      - run: node --check web/app.js && node --check native/desktop/main.cjs && python -m compileall -q api.py engine.py storage.py telegram_bot.py
+  browser-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: |
+          CHOOSABLE_DB=/tmp/choosable-ui.db python app.py > /tmp/choosable-server.log 2>&1 &
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8000/health && break; sleep 1; done
+          python scripts/smoke_ui.py

@@ -1,0 +1,10 @@
+# Replace this host with your actual domain.
+choosable.example {
+    request_body {
+        max_size 128KB
+    }
+    reverse_proxy 127.0.0.1:8000
+    header {
+        Strict-Transport-Security "max-age=31536000"
+    }
+}

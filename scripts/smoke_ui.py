@@ -1,0 +1,26 @@
+from playwright.sync_api import sync_playwright,expect
+with sync_playwright() as p:
+ b=p.chromium.launch(headless=True,args=['--no-sandbox'])
+ ctx=b.new_context(viewport={'width':1440,'height':960});page=ctx.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('console',lambda msg: print('CONSOLE',msg.text) if msg.type=='error' else None)
+ page.route('https://telegram.org/**',lambda route:route.abort())
+ page.goto('http://127.0.0.1:8000');expect(page.get_by_role('button',name='Помоги выбрать ужин')).to_be_visible(timeout=10000)
+ page.screenshot(path='/tmp/choosable-desktop.png',full_page=True)
+ page.get_by_role('button',name='Помоги выбрать ужин').click()
+ expect(page.get_by_role('heading',name='Что сейчас откликается?')).to_be_visible();page.screenshot(path='/tmp/choosable-question.png',full_page=True)
+ page.get_by_role('button',name='Домашнее и уютное').click();page.get_by_role('button',name='Приготовить дома').click()
+ expect(page.get_by_role('heading',name='Сколько времени есть на кухню?')).to_be_visible();page.get_by_role('button',name='30 минут').click()
+ expect(page.get_by_role('heading',name='Сколько сил хочется потратить?')).to_be_visible();page.get_by_role('button',name='Минимум усилий').click()
+ page.get_by_role('button',name='Пока не знаю').click()
+ page.get_by_role('button',name='Средний').click()
+ expect(page.get_by_role('heading',name='Что уже есть дома?')).to_be_visible()
+ page.get_by_role('button',name='Подобрать из этого').click()
+ expect(page.get_by_role('heading',name='Есть несколько идей')).to_be_visible()
+ page.screenshot(path='/tmp/choosable-results.png',full_page=True)
+ page.get_by_role('button',name='Рецепт и продукты').first.click();expect(page.get_by_role('dialog')).to_be_visible();page.get_by_role('button',name='Выбираю это').click();expect(page.get_by_role('heading',name='Ужин выбран!')).to_be_visible()
+ page.get_by_role('button',name='Мне нравится').click();expect(page.get_by_text('Спасибо, запомнили.')).to_be_visible()
+ page.get_by_role('button',name='История').click();expect(page.get_by_role('heading',name='История ужинов')).to_be_visible();expect(page.get_by_text('Понравилось',exact=False)).to_be_visible()
+ assert not errors,errors
+ # Isolated mobile session and no horizontal overflow
+ mobile=b.new_context(viewport={'width':390,'height':844},is_mobile=True,device_scale_factor=1,has_touch=True);m=mobile.new_page();m.route('https://telegram.org/**',lambda r:r.abort());m.goto('http://127.0.0.1:8000');expect(m.get_by_role('button',name='Помоги выбрать ужин')).to_be_visible();m.screenshot(path='/tmp/choosable-mobile.png',full_page=True);assert m.evaluate('document.documentElement.scrollWidth<=innerWidth')
+ m.get_by_role('button',name='Помоги выбрать ужин').click();expect(m.get_by_role('heading',name='Что сейчас откликается?')).to_be_visible();m.screenshot(path='/tmp/choosable-mobile-question.png',full_page=True);assert m.evaluate('document.documentElement.scrollWidth<=innerWidth')
+ print('DESKTOP + MOBILE FLOW PASSED');b.close()

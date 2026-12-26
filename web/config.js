@@ -1,0 +1,1 @@
+window.CHOOSABLE_API = "";

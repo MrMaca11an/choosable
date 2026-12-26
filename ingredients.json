@@ -1,0 +1,887 @@
+[
+  {
+    "id": "паста",
+    "name": "паста",
+    "topic": "Pasta",
+    "media": {
+      "path": "/assets/food/25ebb99e20870c5b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:(Pasta)_by_David_Adam_Kess_(pic.2).jpg",
+      "author": "David Adam Kess",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "(Pasta)_by_David_Adam_Kess_(pic.2).jpg",
+      "sha256": "ad1e2bc89bea47b647fd7e480154bea878c379e13261d97b809cef11f137af66",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "томаты",
+    "name": "томаты",
+    "topic": "Tomato",
+    "media": {
+      "path": "/assets/food/c8f93e395771f3dc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+      "author": "Softeis",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "Tomato_je.jpg",
+      "sha256": "8a03f745ecc38684a666ef43da853e88ada8709e22fd4b8c2104d2b51667a148",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "чеснок",
+    "name": "чеснок",
+    "topic": "Garlic",
+    "media": {
+      "path": "/assets/food/58be5850cd1e626c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Allium_sativum_Woodwill_1793.jpg",
+      "author": "https://web.archive.org/web/20050304045828/http://www.meemelink.com/prints%20pages/16759.Liliaceae%20-%20Allium%20sativum.htm",
+      "license": "Public domain",
+      "license_url": "",
+      "file": "Allium_sativum_Woodwill_1793.jpg",
+      "sha256": "623272982583c02e39ee6461213c52146ab74230cbe594eaa5ca31ee739ee432",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "оливковое масло",
+    "name": "оливковое масло",
+    "topic": "Olive oil",
+    "media": {
+      "path": "/assets/food/b43865cbcad01baa.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Oliwa_z_oliwek_Garda_DOP_(1).jpg",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "2023 Oliwa z oliwek Garda DOP (1).jpg",
+      "sha256": "82464e3f5e9c2ee52126c5f49ef56091f5b3012a7e2a482bcb52cf9bd1aa20e0",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "яйца",
+    "name": "яйца",
+    "topic": "Egg as food",
+    "media": {
+      "path": "/assets/food/30324c1d029cee4a.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2014.04.24_Chiken_Eggs_in_Belarus_Minsk_Zeleny_Lug.jpg",
+      "author": "Tess Mattew",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "2014.04.24 Chiken Eggs in Belarus Minsk Zeleny Lug.jpg",
+      "sha256": "9b884a19134e87a44bb081d929326552e4f4a22a5f0da7ca1f6f6a19f8154492",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "молоко",
+    "name": "молоко",
+    "topic": "Milk",
+    "media": {
+      "path": "/assets/food/137b6f8ef836daf6.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Glass_of_Milk_(33657535532).jpg",
+      "author": "NIAID",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "file": "Glass_of_Milk_(33657535532).jpg",
+      "sha256": "1dc2779fc636a2e34649ed3ad36fa515840da9e6ff911e7b796fa07b8308bfb0",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "сливочное масло",
+    "name": "сливочное масло",
+    "topic": "Butter",
+    "media": {
+      "path": "/assets/food/113589c52e9c0d88.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:A_mound_of_butter.jpg",
+      "author": "anokarina  from United States",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "file": "A mound of butter.jpg",
+      "sha256": "5aca62391780b50e8c15b8d1daf2f4ee596ac93001d1d55e1fd765a8c591d7e6",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "булочка",
+    "name": "булочка",
+    "topic": "Bread roll",
+    "media": {
+      "path": "/assets/food/e4de56c4308bdaff.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:CrunchyBuns.JPG",
+      "author": "Raysonho @ Open Grid Scheduler / Grid Engine",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "file": "CrunchyBuns.JPG",
+      "sha256": "1608bad43dc62043377e5ef863feaaf62ca52e46d0c1ba8fb94ebab50c68632a",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "говядина",
+    "name": "говядина",
+    "topic": "Beef",
+    "media": {
+      "path": "/assets/food/f2af5963b973443b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2018-04-22_Minced_beef_meat.jpg",
+      "author": "Maksym Kozlenko",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "2018-04-22 Minced beef meat.jpg",
+      "sha256": "54c127e2c0882161592f97ddb36917ab7d567ffac7ae9c765bf763fa6c66868d",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "сыр",
+    "name": "сыр",
+    "topic": "Cheese",
+    "media": {
+      "path": "/assets/food/7e9b7d25e2a76ebb.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:International_cheese_platters.jpg",
+      "author": "Tim Reckmann",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "file": "International_cheese_platters.jpg",
+      "sha256": "e51186049e2fb92ef694b8399515ae182b482b9516bcae7bae9f74d96ff31d8e",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "салат",
+    "name": "салат",
+    "topic": "Lettuce",
+    "media": {
+      "path": "/assets/food/edb75d663ddc56eb.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fresh_Green_Lettuce_Leaves_on_a_Plate.jpg",
+      "author": "Uthman salma",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "file": "Fresh Green Lettuce Leaves on a Plate.jpg",
+      "sha256": "c12cbf325f3a22402faa7a6104cf817cf92c63ad8cf254712fdf4ff77b4dc890",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "лапша",
+    "name": "лапша",
+    "topic": "Noodle",
+    "media": {
+      "path": "/assets/food/135e43ab4347d707.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dalian_Liaoning_China_Noodlemaker-01.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Dalian_Liaoning_China_Noodlemaker-01.jpg",
+      "sha256": "308bff21d5a9667bf3eefab4e49eee17463113f74d7354c2fc11268646c52225",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "бульон",
+    "name": "бульон",
+    "topic": "Stock (food)",
+    "media": {
+      "path": "/assets/food/0bb11c86b0ac81df.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Making_stock_for_pho_bo.jpg",
+      "author": "Blue Lotus",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "file": "Making_stock_for_pho_bo.jpg",
+      "sha256": "194812933d7adb59593ed218a1f2d30e9b7d8c331f8fe462484f7d9c34602ec3",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "зелёный лук",
+    "name": "зелёный лук",
+    "topic": "Scallion",
+    "media": {
+      "path": "/assets/food/815dd8ab55f713fd.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:CSA-Red-Spring-Onions.jpg",
+      "author": "Evan-Amos",
+      "license": "Public domain",
+      "license_url": "",
+      "file": "CSA-Red-Spring-Onions.jpg",
+      "sha256": "28c646362d7cd27a0ff2bf1f553438219e3e13a1aff1d95b03d84012822f1315",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "соевый соус",
+    "name": "соевый соус",
+    "topic": "Soy sauce",
+    "media": {
+      "path": "/assets/food/9e7874cb5c6bcd55.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Soy_sauce_2.jpg",
+      "author": "국립국어원",
+      "license": "CC BY-SA 2.0 kr",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en",
+      "file": "Soy_sauce_2.jpg",
+      "sha256": "7bbca3f4152e0c021d28dc973f241810525c9aac140f14ad82c6525324d85de2",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "авокадо",
+    "name": "авокадо",
+    "topic": "Avocado",
+    "media": {
+      "path": "/assets/food/690c586af0ce5dcc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG",
+      "author": "B.navez",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Persea_americana_fruit_2.JPG",
+      "sha256": "587341e36079a80be372fedc1788b05eb423ad769598b6239d4bbaed54a00055",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "огурец",
+    "name": "огурец",
+    "topic": "Cucumber",
+    "media": {
+      "path": "/assets/food/03c381015cac9e99.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg",
+      "author": "Stephen Ausmus, USDA ARS",
+      "license": "Public domain",
+      "license_url": "",
+      "file": "ARS_cucumber.jpg",
+      "sha256": "1f74a2355e21ba4515b7c3df445424e00679a02899f505fe18fdae511414e8a3",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "лимон",
+    "name": "лимон",
+    "topic": "Lemon",
+    "media": {
+      "path": "/assets/food/d14c3ebde045e08a.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:P1030323.JPG",
+      "author": "Elena Chochkova",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "P1030323.JPG",
+      "sha256": "1032e97cb814a811d20ac360f8c00b4746457ed4ef32f0e5d2f18ae3146d9dfd",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "курица",
+    "name": "курица",
+    "topic": "Chicken as food",
+    "media": {
+      "path": "/assets/food/c6eec896be808087.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chicken_breasts-01.jpg",
+      "author": "YoAmes",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "file": "Chicken breasts-01.jpg",
+      "sha256": "a118b7ae5ee5127ca8d584a5c5ba0ebd38a9a73b4fa678f21d7f25f1b43481d0",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "картофель",
+    "name": "картофель",
+    "topic": "Potato",
+    "media": {
+      "path": "/assets/food/1de59f4eb2450bfa.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Patates.jpg",
+      "author": "Scott Bauer, USDA ARS",
+      "license": "Public domain",
+      "license_url": "",
+      "file": "Patates.jpg",
+      "sha256": "1b752cf0d2d84f9e6c1bb48af7de567b479b8cb1fb4bf7c930dde4dd0622eb34",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "рис",
+    "name": "рис",
+    "topic": "Rice",
+    "media": {
+      "path": "/assets/food/552542335323ccc4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Thai_jasmine_rice_uncooked.jpg",
+      "author": "Takeaway",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Thai jasmine rice uncooked.jpg",
+      "sha256": "dda2476f1626f9037cc31144446f56fe8fb1c6921350620ef174a0614f048c32",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "морковь",
+    "name": "морковь",
+    "topic": "Carrot",
+    "media": {
+      "path": "/assets/food/16fb84713beb478e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg",
+      "author": "Evan-Amos",
+      "license": "Public domain",
+      "license_url": "",
+      "file": "Vegetable-Carrot-Bundle-wStalks.jpg",
+      "sha256": "666d8c07d5f9b3d13edb8c08821b2e0b24754fe647002d9b3d484654e57061b1",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "горошек",
+    "name": "горошек",
+    "topic": "Pea",
+    "media": {
+      "path": "/assets/food/6af3b29276b5c06b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Doperwt_rijserwt_peulen_Pisum_sativum.jpg",
+      "author": "Rasbak",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "Doperwt_rijserwt_peulen_Pisum_sativum.jpg",
+      "sha256": "28677b8c940cb64d8f90739c520e32ef2bb975ff6e32122231089b898285a266",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "тортилья",
+    "name": "тортилья",
+    "topic": "Tortilla",
+    "media": {
+      "path": "/assets/food/0d46f85aae4e313f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Stacks_of_corn_tortillas_and_flour_tortillas,_with_the_top_one_rolled,_side_view_(2).jpg",
+      "author": "Vigilantcosmicpenguin",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "file": "Stacks_of_corn_tortillas_and_flour_tortillas,_with_the_top_one_rolled,_side_view_(2).jpg",
+      "sha256": "4d07f41a85fd1b15d65dce99a31697cb44da62f2a3ac57373cc4aa412e2e710a",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "фасоль",
+    "name": "фасоль",
+    "topic": "Bean",
+    "media": {
+      "path": "/assets/food/07472bc85ae45d73.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kidney_beans_(already_cooked).jpg",
+      "author": "Aderiqueza",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Kidney beans (already cooked).jpg",
+      "sha256": "f70ff98d70e271c562d308ca34c8e02862a3ec9166a07b91fea0bf4b9cdb933f",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "лайм",
+    "name": "лайм",
+    "topic": "Lime (fruit)",
+    "media": {
+      "path": "/assets/food/8b36a1249f5370fd.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2limes.tif",
+      "author": "Maitra",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "2limes.tif",
+      "sha256": "d905824534968121f2286b7e91cd6ba46c3da655e4e4e7637009a41ea8665c1a",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "бекон",
+    "name": "бекон",
+    "topic": "Bacon",
+    "media": {
+      "path": "/assets/food/72c9e79744f877d1.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Made20bacon.png",
+      "author": "Made20rder555",
+      "license": "Public domain",
+      "license_url": "",
+      "file": "Made20bacon.png",
+      "sha256": "388944ed3e3a8c9363c04d4fafa984906518de387e86e49c784363f2ce3412ab",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "пармезан",
+    "name": "пармезан",
+    "topic": "Parmigiano Reggiano",
+    "media": {
+      "path": "/assets/food/48ada8e70d0b6f76.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Parmigiano_Reggiano,_Italien,_Europ%C3%A4ische_Union.jpg",
+      "author": "Naturpuur",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Parmigiano_Reggiano,_Italien,_Europäische_Union.jpg",
+      "sha256": "63ee549dd34df0c1b0ffd7fa5fbb1a16e1defef07e06fa1b69ca668d34c904f1",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "фета",
+    "name": "фета",
+    "topic": "Feta",
+    "media": {
+      "path": "/assets/food/818cf2c99ea23e63.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Feta_Cheese.jpg",
+      "author": "JJ Harrison  ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "file": "Feta_Cheese.jpg",
+      "sha256": "1a8cb6e01a1f831642a9236abfd0190987d903f1b93b62e24ecf5ff9a2a4a84e",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "оливки",
+    "name": "оливки",
+    "topic": "Olive",
+    "media": {
+      "path": "/assets/food/df5610e3153a88d6.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Olivesfromjordan.jpg",
+      "author": "en:User:Nickfraser",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "Olivesfromjordan.jpg",
+      "sha256": "95e8d69e16c4da26401b2318d1dc6b8ac79003db896c48d15a442739ddf48e5c",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "лук",
+    "name": "лук",
+    "topic": "Onion",
+    "media": {
+      "path": "/assets/food/8153f60452d78d8a.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg",
+      "author": "Colin",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Mixed_onions.jpg",
+      "sha256": "64697922dae3757087ab4242ca8026d95d72664712a70c4d6ed7e7e47ad5674c",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "перец",
+    "name": "перец",
+    "topic": "Bell pepper",
+    "media": {
+      "path": "/assets/food/c3bd458e165571a4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Green-Yellow-Red-Pepper-2009.jpg",
+      "author": "Kham Tran  -  www.khamtran.com",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Green-Yellow-Red-Pepper-2009.jpg",
+      "sha256": "cd0ed78d71e417d19c36ff4dc1c464595e493c5dbf2f8d19c0599ccf155da1b2",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "лосось",
+    "name": "лосось",
+    "topic": "Salmon as food",
+    "media": {
+      "path": "/assets/food/aa3322206f947808.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Raw_salmon_fillets.jpg",
+      "author": "FULVIO_TOGNON",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "file": "Raw salmon fillets.jpg",
+      "sha256": "c5315be282a93bdcc7087986ea57b5a3f051bd265d1b934a20f39c2d68a8c41b",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "брокколи",
+    "name": "брокколи",
+    "topic": "Broccoli",
+    "media": {
+      "path": "/assets/food/929df40c48d8a0f4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Broccoli_from_San_Francisco_farmers_market.jpg",
+      "author": "HaJunkiyada",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Liat Portal for Foodie Disorder - Broccoli from San Francisco farmers market.jpg",
+      "sha256": "98fee73682961e816938c51ba892e2f2fc6c4f9514d7529f6dd9ebfc0475763b",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "тесто для пиццы",
+    "name": "тесто для пиццы",
+    "topic": "Pizza dough",
+    "media": {
+      "path": "/assets/food/89eff068fd679820.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%94%9F%E5%9C%B0%E7%8E%89.JPG",
+      "author": "赤犬",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "生地玉.JPG",
+      "sha256": "b73e5a51025f888844b1a6a6fda9428075da849916e80f196cefc9631d2a94e4",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "моцарелла",
+    "name": "моцарелла",
+    "topic": "Mozzarella",
+    "media": {
+      "path": "/assets/food/66bb49a5a50cc493.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Mozzarella_di_bufala3.jpg",
+      "author": "Popo le Chien",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Mozzarella_di_bufala3.jpg",
+      "sha256": "718883b383681f22acc6c99dde499956d0af69926fb39e05ea31b3808f2002ea",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "базилик",
+    "name": "базилик",
+    "topic": "Basil",
+    "media": {
+      "path": "/assets/food/5798f5ff20a4a651.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Basil_leaves.jpg",
+      "author": "Paul Goyette",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "file": "Basil leaves.jpg",
+      "sha256": "03cce24327200c754edcff1a494b305796701f1ecd4f7512e671f49505cc9546",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "мука",
+    "name": "мука",
+    "topic": "Flour",
+    "media": {
+      "path": "/assets/food/f981b257360db14d.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:All-Purpose_Flour_(4107895947).jpg",
+      "author": "Veganbaking.net  from USA",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "file": "All-Purpose Flour (4107895947).jpg",
+      "sha256": "255d57edc632092e1daba51a67454ce0a0fc9d6010d66b36cb6b45511a9f4697",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "разрыхлитель",
+    "name": "разрыхлитель",
+    "topic": "Baking powder",
+    "media": {
+      "path": "/assets/food/21aae6a543d01836.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:BakingPowder.jpg",
+      "author": "Lou Sander",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "BakingPowder.jpg",
+      "sha256": "f670d87c4abd8f6991200e03195b993197009a3722bb1fe8c98cd557a83b2c82",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "нут",
+    "name": "нут",
+    "topic": "Chickpea",
+    "media": {
+      "path": "/assets/food/508894bbc88646c4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chickpeas_-_The_Coconut_Island_2025-10-05.jpg",
+      "author": "Andy Li",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "file": "Chickpeas - The Coconut Island 2025-10-05.jpg",
+      "sha256": "180e0ed18ea522cfc04a0696f0ccbb8acfe4b009b50364a9bdd57d949df01f44",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "тахини",
+    "name": "тахини",
+    "topic": "Tahini",
+    "media": {
+      "path": "/assets/food/8d35a770a5d66fb7.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tahina.JPG",
+      "author": "Gilabrand",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Tahina.JPG",
+      "sha256": "ebc038337a39ea6f88dd5289a3163a31b0f3ba8fe8a3253ed12402c8a3a585cf",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "пита",
+    "name": "пита",
+    "topic": "Pita",
+    "media": {
+      "path": "/assets/food/decd9ad7bd27d037.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Pita_Bread.jpg",
+      "author": "Azure Dragon of the East",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Pita_Bread.jpg",
+      "sha256": "952b08e81bf0d23ff860e3a59d64cd30e35ad91e21d343b3ef553cf3848dadbd",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "кокосовое молоко",
+    "name": "кокосовое молоко",
+    "topic": "Coconut milk",
+    "media": {
+      "path": "/assets/food/e711aa1b4ed4715f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cononut_milk.JPG",
+      "author": "S Sepp",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Cononut_milk.JPG",
+      "sha256": "4ff9dd27fdf4fa3f8a427239911257b0d91b7440d1197af7cfefed2b13bd33a8",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "карри",
+    "name": "карри",
+    "topic": "Curry powder",
+    "media": {
+      "path": "/assets/food/e5b2c6246d41e2db.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Curry_powder_in_the_spice-bazaar_in_Istanbul.jpg",
+      "author": "Thomas Steiner",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "Curry_powder_in_the_spice-bazaar_in_Istanbul.jpg",
+      "sha256": "f2df78cb38bf1eec7be9c7db2a878d08b835d37a2956b8894a0a1e8e597f9fba",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "мисо-паста",
+    "name": "мисо-паста",
+    "topic": "Miso",
+    "media": {
+      "path": "/assets/food/ea891f43d5861377.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Miso_001.jpg",
+      "author": "https://publicdomainq.net/miso-0018849/",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "file": "Miso_001.jpg",
+      "sha256": "188e32f8a7eb4a15c8f4fe93b718ac1bcbcbd97db7f33648e2d4c3bb37140496",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "тофу",
+    "name": "тофу",
+    "topic": "Tofu",
+    "media": {
+      "path": "/assets/food/dc52133818b9eda2.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Japanese_SilkyTofu_(Kinugoshi_Tofu).JPG",
+      "author": "DryPot",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "Japanese_SilkyTofu_(Kinugoshi_Tofu).JPG",
+      "sha256": "f88baa832d883e4e4226f5c9824432dcbc2a9d8270519e7539c5634d3cf90cb5",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "водоросли",
+    "name": "водоросли",
+    "topic": "Edible seaweed",
+    "media": {
+      "path": "/assets/food/d285c67f3f89e909.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dried_wakame.jpg",
+      "author": "Fumikas Sagisavas",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "file": "Dried wakame.jpg",
+      "sha256": "d967ec74d238c2d577b2e06171d07fbd3a01e669b0403857cbf57ac967cf9663",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "шампиньоны",
+    "name": "шампиньоны",
+    "topic": "Agaricus bisporus",
+    "media": {
+      "path": "/assets/food/bc19b046f1b998ce.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:ChampignonMushroom.jpg",
+      "author": "chris_73",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "ChampignonMushroom.jpg",
+      "sha256": "ec4643bab1d8684f013ad556f8c54c072f9762c0c674759c69c623304fe627f1",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "баклажан",
+    "name": "баклажан",
+    "topic": "Eggplant",
+    "media": {
+      "path": "/assets/food/b2897f4d05642dfc.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG",
+      "author": "Joydeep",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Solanum_melongena_24_08_2012_(1).JPG",
+      "sha256": "2f8fc0f0fe4334eeedbd19024dc2c656f2ca6dd7774919d4fb084d08b99d21b5",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "кабачок",
+    "name": "кабачок",
+    "topic": "Zucchini",
+    "media": {
+      "path": "/assets/food/4ad73638c877b08e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:CSA-Striped-Zucchini.jpg",
+      "author": "Evan-Amos",
+      "license": "Public domain",
+      "license_url": "",
+      "file": "CSA-Striped-Zucchini.jpg",
+      "sha256": "54d180c3d6046b5eec251e0bc9b4693de85b4e020dbccf6e6a22e1fd9da25669",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "треска",
+    "name": "треска",
+    "topic": "Cod as food",
+    "media": {
+      "path": "/assets/food/a73b15fab901eba2.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cod_fillet.jpg",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Cod fillet.jpg",
+      "sha256": "f3817588e600eec5fc355546fa9d06f3d046bea590df45ece5920d689140fa19",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "капуста",
+    "name": "капуста",
+    "topic": "Cabbage",
+    "media": {
+      "path": "/assets/food/c0ff0af852cb4d32.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cabbage_in_a_stack.jpg",
+      "author": "Jeffery Martin",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "file": "Cabbage in a stack.jpg",
+      "sha256": "fbc87bcd9f5655a539e49bba5ab41075353b539dd6edaee2bf8dcbf31b4ec599",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "йогурт",
+    "name": "йогурт",
+    "topic": "Yogurt",
+    "media": {
+      "path": "/assets/food/cc172ea586409256.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Joghurt.jpg",
+      "author": "No machine-readable author provided.  Rainer Zenz  assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "Joghurt.jpg",
+      "sha256": "624ff56bfba41c5c5aa5346cb8b063b501e4c1bc2c62411010d8f4d1eaae0c20",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "хлеб",
+    "name": "хлеб",
+    "topic": "Bread",
+    "media": {
+      "path": "/assets/food/6682836aaec9a2eb.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG",
+      "author": "3268zauber",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Korb_mit_Brötchen.JPG",
+      "sha256": "a44ddfa5ec338d2991e1d7904f35feaafa7c685df30d573c4ef362b7aa2f20fa",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "творог",
+    "name": "творог",
+    "topic": "Quark (dairy product)",
+    "media": {
+      "path": "/assets/food/035684626c476277.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Skimmed_milk_quark_on_spoon.jpg",
+      "author": "SKopp",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Skimmed_milk_quark_on_spoon.jpg",
+      "sha256": "ee1833bb36198d0feb08a669989304e52de05cfdf72a12684b7e77b85f058aca",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "пельмени",
+    "name": "пельмени",
+    "topic": "Pelmeni",
+    "media": {
+      "path": "/assets/food/1ebbc74793e2e295.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Pelmeni_Russian.jpg",
+      "author": "Eugene Kim  @ Flickr",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "file": "Pelmeni_Russian.jpg",
+      "sha256": "4af8b0f028dd86172830452336340b81b730b8be774a2f35d0e08eea75f1bdbe",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "сметана",
+    "name": "сметана",
+    "topic": "Sour cream",
+    "media": {
+      "path": "/assets/food/7b47d1ccf13143b4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sour_Cream.jpg",
+      "author": "jules",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "file": "Sour Cream.jpg",
+      "sha256": "b9e769b23ed82add80f0d97c640175c2dd0cb9d45cc6aa4c4255906b19d5c87a",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "киноа",
+    "name": "киноа",
+    "topic": "Quinoa",
+    "media": {
+      "path": "/assets/food/ab9ebd5d7c90e885.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:QuinoaGrains.jpg",
+      "author": "User:Ben_pcc .",
+      "license": "Public domain",
+      "license_url": "",
+      "file": "QuinoaGrains.jpg",
+      "sha256": "620e227e848252f293f7f10bd8865d018fa49e8f3d3569dec633584a2411e88e",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "гречка",
+    "name": "гречка",
+    "topic": "Buckwheat",
+    "media": {
+      "path": "/assets/food/1027d552e6e6bbbf.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kasha.png",
+      "author": "Zigzig20s",
+      "license": "Public domain",
+      "license_url": "",
+      "file": "Kasha.png",
+      "sha256": "3ac2f47e823f8b188ea71058cf0899ce9d4633be63b32c04fdd675996842e67f",
+      "changes": "Scaled and converted to WebP"
+    }
+  }
+]

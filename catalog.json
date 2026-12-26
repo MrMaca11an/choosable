@@ -1,96 +1,1751 @@
 [
   {
-    "id": 0,
+    "id": "tomato-pasta",
     "name": "Паста с томатами",
+    "topic": "Pasta al pomodoro",
+    "cuisine": "Итальянская",
     "mood": "уютное",
+    "texture": "сочное",
+    "protein": "растительное",
     "minutes": 20,
+    "effort": 1,
+    "cost": 1,
     "ingredients": [
       "паста",
       "томаты",
-      "чеснок"
+      "чеснок",
+      "оливковое масло"
     ],
-    "recipe": "Отварить пасту. Обжарить чеснок и томаты, смешать."
+    "items": [
+      {
+        "name": "паста",
+        "amount": "180 г"
+      },
+      {
+        "name": "томаты",
+        "amount": "300 г"
+      },
+      {
+        "name": "чеснок",
+        "amount": "2 зубчика"
+      },
+      {
+        "name": "оливковое масло",
+        "amount": "1 ст. л."
+      }
+    ],
+    "steps": [
+      "Отварите пасту по инструкции.",
+      "Обжарьте чеснок в масле, добавьте нарезанные томаты и тушите 8 минут.",
+      "Смешайте с пастой и подавайте."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/e025d4e596e1f337.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Spaghettata.JPG",
+      "author": "Dr.Conati",
+      "license": "Public domain",
+      "license_url": "",
+      "file": "Spaghettata.JPG",
+      "sha256": "99d1bed16a98c9cf02e49ba5a6731e8607ef940051f803a7b8bbeba9156c72fa",
+      "changes": "Scaled and converted to WebP"
+    }
   },
   {
-    "id": 1,
+    "id": "omelette",
     "name": "Омлет",
+    "topic": "Omelette",
+    "cuisine": "Европейская",
     "mood": "лёгкое",
+    "texture": "нежное",
+    "protein": "яйца",
     "minutes": 10,
+    "effort": 1,
+    "cost": 1,
     "ingredients": [
       "яйца",
-      "молоко"
+      "молоко",
+      "сливочное масло"
     ],
-    "recipe": "Взбить яйца с молоком, приготовить на сковороде до готовности."
+    "items": [
+      {
+        "name": "яйца",
+        "amount": "4 шт."
+      },
+      {
+        "name": "молоко",
+        "amount": "60 мл"
+      },
+      {
+        "name": "сливочное масло",
+        "amount": "10 г"
+      }
+    ],
+    "steps": [
+      "Взбейте яйца с молоком.",
+      "Разогрейте масло, вылейте смесь.",
+      "Готовьте на слабом огне под крышкой до полного схватывания."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/dd8643ca23e53d70.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:FoodOmelete.jpg",
+      "author": "Renee Comet (photographer)",
+      "license": "Public domain",
+      "license_url": "",
+      "file": "FoodOmelete.jpg",
+      "sha256": "dd146834529ba0e279393f4c81b7736179425daba0c8e7fcd0c0e594474f6b5a",
+      "changes": "Scaled and converted to WebP"
+    }
   },
   {
-    "id": 2,
+    "id": "burger",
     "name": "Бургер",
+    "topic": "Hamburger",
+    "cuisine": "Американская",
     "mood": "сытное",
+    "texture": "сочное",
+    "protein": "мясо",
     "minutes": 25,
+    "effort": 2,
+    "cost": 2,
     "ingredients": [
       "булочка",
       "говядина",
-      "сыр"
+      "сыр",
+      "томаты",
+      "салат"
     ],
-    "recipe": "Приготовить котлету до безопасной температуры, собрать бургер."
+    "items": [
+      {
+        "name": "булочка",
+        "amount": "2 шт."
+      },
+      {
+        "name": "говядина",
+        "amount": "300 г"
+      },
+      {
+        "name": "сыр",
+        "amount": "2 ломтика"
+      },
+      {
+        "name": "томаты",
+        "amount": "1 шт."
+      },
+      {
+        "name": "салат",
+        "amount": "4 листа"
+      }
+    ],
+    "steps": [
+      "Сформируйте две котлеты и обжарьте до 71°C внутри.",
+      "Подогрейте булочки.",
+      "Соберите бургер с сыром, томатом и салатом."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/ab52880231e6de9b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:RedDot_Burger.jpg",
+      "author": "Hongreddotbrewhouse",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "RedDot_Burger.jpg",
+      "sha256": "af8be040c124a8cf81a934eba3d96351851fefe27f208205886ad199777fc00e",
+      "changes": "Scaled and converted to WebP"
+    }
   },
   {
-    "id": 3,
+    "id": "ramen",
     "name": "Рамен",
-    "mood": "необычное",
+    "topic": "Ramen",
+    "cuisine": "Японская",
+    "mood": "яркое",
+    "texture": "сочное",
+    "protein": "яйца",
     "minutes": 30,
+    "effort": 2,
+    "cost": 2,
     "ingredients": [
       "лапша",
       "бульон",
-      "яйца"
+      "яйца",
+      "зелёный лук",
+      "соевый соус"
     ],
-    "recipe": "Приготовить лапшу в бульоне, добавить готовое яйцо."
+    "items": [
+      {
+        "name": "лапша",
+        "amount": "180 г"
+      },
+      {
+        "name": "бульон",
+        "amount": "700 мл"
+      },
+      {
+        "name": "яйца",
+        "amount": "2 шт."
+      },
+      {
+        "name": "зелёный лук",
+        "amount": "20 г"
+      },
+      {
+        "name": "соевый соус",
+        "amount": "2 ст. л."
+      }
+    ],
+    "steps": [
+      "Доведите бульон до кипения, добавьте соевый соус.",
+      "Отварите лапшу и яйца до готовности.",
+      "Разложите лапшу по мискам, залейте бульоном, добавьте яйцо и лук."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/4bd790a5108519bb.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg",
+      "author": "Quercus acuta",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Shoyu_Ramen（Tokyo_Ramen）_-_01.jpg",
+      "sha256": "727eb4bd0827031ef6ba5c4021c576d2cb051ebafe90e48e313295fc57f02e06",
+      "changes": "Scaled and converted to WebP"
+    }
   },
   {
-    "id": 4,
+    "id": "avocado-salad",
     "name": "Салат с авокадо",
+    "topic": "Avocado salad",
+    "cuisine": "Европейская",
     "mood": "лёгкое",
+    "texture": "свежее",
+    "protein": "растительное",
     "minutes": 10,
+    "effort": 1,
+    "cost": 2,
     "ingredients": [
       "авокадо",
       "огурец",
-      "томаты"
+      "томаты",
+      "лимон",
+      "оливковое масло"
     ],
-    "recipe": "Нарезать овощи и смешать."
+    "items": [
+      {
+        "name": "авокадо",
+        "amount": "1 шт."
+      },
+      {
+        "name": "огурец",
+        "amount": "1 шт."
+      },
+      {
+        "name": "томаты",
+        "amount": "2 шт."
+      },
+      {
+        "name": "лимон",
+        "amount": "1/2 шт."
+      },
+      {
+        "name": "оливковое масло",
+        "amount": "1 ст. л."
+      }
+    ],
+    "steps": [
+      "Нарежьте овощи и авокадо.",
+      "Смешайте с соком лимона и маслом.",
+      "Подавайте сразу."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/c494a0ba0c3a404c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Argentine_avocado_salad_with_tomato_and_red_bell_pepper_in_a_glass_bowl.jpg",
+      "author": "Horacio Cambeiro",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Argentine avocado salad with tomato and red bell pepper in a glass bowl.jpg",
+      "sha256": "7f910febbd66f268cb19012259f98d364d967fef348ac49cc67de7dc4574cc69",
+      "changes": "Scaled and converted to WebP"
+    }
   },
   {
-    "id": 5,
-    "name": "Картофель с курицей",
+    "id": "chicken-potato",
+    "name": "Курица с картофелем",
+    "topic": "Roast chicken",
+    "cuisine": "Домашняя",
     "mood": "сытное",
-    "minutes": 40,
+    "texture": "хрустящее",
+    "protein": "мясо",
+    "minutes": 45,
+    "effort": 1,
+    "cost": 2,
     "ingredients": [
+      "курица",
       "картофель",
-      "курица"
+      "чеснок",
+      "оливковое масло"
     ],
-    "recipe": "Запечь до полной готовности курицы и картофеля."
+    "items": [
+      {
+        "name": "курица",
+        "amount": "450 г"
+      },
+      {
+        "name": "картофель",
+        "amount": "500 г"
+      },
+      {
+        "name": "чеснок",
+        "amount": "2 зубчика"
+      },
+      {
+        "name": "оливковое масло",
+        "amount": "1 ст. л."
+      }
+    ],
+    "steps": [
+      "Разогрейте духовку до 200°C.",
+      "Нарежьте картофель, смешайте с маслом и чесноком, выложите вместе с курицей.",
+      "Запекайте до мягкости картофеля и 74°C внутри курицы."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/13fe0054e347d6e4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg",
+      "author": "Evan Swigart  from Chicago, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "file": "Max's_Roasted_Chicken_-_Evan_Swigart.jpg",
+      "sha256": "8033aab77e6f0732094e218241bd5c3d4ba76dd0d6c3f70b1ffeaec550667e4d",
+      "changes": "Scaled and converted to WebP"
+    }
   },
   {
-    "id": 6,
-    "name": "Рис с овощами",
+    "id": "fried-rice",
+    "name": "Жареный рис с овощами",
+    "topic": "Fried rice",
+    "cuisine": "Азиатская",
     "mood": "уютное",
+    "texture": "сочное",
+    "protein": "растительное",
     "minutes": 20,
+    "effort": 1,
+    "cost": 1,
     "ingredients": [
       "рис",
       "морковь",
-      "горошек"
+      "горошек",
+      "соевый соус",
+      "оливковое масло"
     ],
-    "recipe": "Отварить рис, обжарить овощи и смешать."
+    "items": [
+      {
+        "name": "рис",
+        "amount": "150 г"
+      },
+      {
+        "name": "морковь",
+        "amount": "1 шт."
+      },
+      {
+        "name": "горошек",
+        "amount": "100 г"
+      },
+      {
+        "name": "соевый соус",
+        "amount": "1 ст. л."
+      },
+      {
+        "name": "оливковое масло",
+        "amount": "1 ст. л."
+      }
+    ],
+    "steps": [
+      "Отварите рис.",
+      "Обжарьте мелко нарезанную морковь и горошек.",
+      "Добавьте рис и соевый соус, прогрейте."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/e544b1152b40a2cd.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fried_Vegetable_Rice.jpeg",
+      "author": "PratishthaSharma1991",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Fried Vegetable Rice.jpeg",
+      "sha256": "1e5cadbcad5b8bc1dbfe135c761029630ff69aff90a7c561d27763f57700cee6",
+      "changes": "Scaled and converted to WebP"
+    }
   },
   {
-    "id": 7,
-    "name": "Тако",
-    "mood": "необычное",
+    "id": "taco",
+    "name": "Тако с фасолью",
+    "topic": "Taco",
+    "cuisine": "Мексиканская",
+    "mood": "яркое",
+    "texture": "хрустящее",
+    "protein": "растительное",
     "minutes": 20,
+    "effort": 1,
+    "cost": 1,
     "ingredients": [
       "тортилья",
       "фасоль",
-      "томаты"
+      "томаты",
+      "лайм",
+      "салат"
     ],
-    "recipe": "Прогреть тортилью, добавить готовую фасоль и томаты."
+    "items": [
+      {
+        "name": "тортилья",
+        "amount": "4 шт."
+      },
+      {
+        "name": "фасоль",
+        "amount": "240 г готовой"
+      },
+      {
+        "name": "томаты",
+        "amount": "2 шт."
+      },
+      {
+        "name": "лайм",
+        "amount": "1 шт."
+      },
+      {
+        "name": "салат",
+        "amount": "4 листа"
+      }
+    ],
+    "steps": [
+      "Прогрейте фасоль и тортильи.",
+      "Нарежьте томаты и салат.",
+      "Наполните тортильи, сбрызните лаймом."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/e03d8580daf15ce8.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Vegetables_and_Black_Bean_Tacos_(7212559656).jpg",
+      "author": "Jennifer  from Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "file": "Vegetables and Black Bean Tacos (7212559656).jpg",
+      "sha256": "27174cec6fee8c767e3e2cbec0c9f06f0dfdb7a243caa6e4be6bf25f4b74c240",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "carbonara",
+    "name": "Карбонара",
+    "topic": "Carbonara",
+    "cuisine": "Итальянская",
+    "mood": "сытное",
+    "texture": "нежное",
+    "protein": "мясо",
+    "minutes": 25,
+    "effort": 2,
+    "cost": 2,
+    "ingredients": [
+      "паста",
+      "бекон",
+      "яйца",
+      "пармезан"
+    ],
+    "items": [
+      {
+        "name": "паста",
+        "amount": "180 г"
+      },
+      {
+        "name": "бекон",
+        "amount": "100 г"
+      },
+      {
+        "name": "яйца",
+        "amount": "2 шт."
+      },
+      {
+        "name": "пармезан",
+        "amount": "50 г"
+      }
+    ],
+    "steps": [
+      "Отварите пасту, оставьте немного воды.",
+      "Обжарьте бекон до готовности.",
+      "Смешайте пасту с яйцами и сыром вне сильного огня; используйте пастеризованные яйца или прогрейте соус до 71°C."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/d5686681bfeb9804.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg",
+      "author": "Javier Somoza",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Espaguetis_carbonara.jpg",
+      "sha256": "7e51219e872e06f91e1c73e997289a98266352373a610115f5f216d9d2aac50d",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "greek-salad",
+    "name": "Греческий салат",
+    "topic": "Greek salad",
+    "cuisine": "Греческая",
+    "mood": "лёгкое",
+    "texture": "свежее",
+    "protein": "сыр",
+    "minutes": 12,
+    "effort": 1,
+    "cost": 2,
+    "ingredients": [
+      "томаты",
+      "огурец",
+      "фета",
+      "оливки",
+      "оливковое масло"
+    ],
+    "items": [
+      {
+        "name": "томаты",
+        "amount": "3 шт."
+      },
+      {
+        "name": "огурец",
+        "amount": "1 шт."
+      },
+      {
+        "name": "фета",
+        "amount": "100 г"
+      },
+      {
+        "name": "оливки",
+        "amount": "50 г"
+      },
+      {
+        "name": "оливковое масло",
+        "amount": "2 ст. л."
+      }
+    ],
+    "steps": [
+      "Нарежьте томаты и огурец.",
+      "Добавьте фету и оливки.",
+      "Заправьте маслом."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/93d1fc9e4795d7ce.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Greece_Food_Horiatiki.JPG",
+      "author": "User:Jpatokal",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Greece_Food_Horiatiki.JPG",
+      "sha256": "970d5dc2b0854fd03b06cacb0d4ffd2dc440551a2c72cfe43dc3f0fd6903aa51",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "shakshuka",
+    "name": "Шакшука",
+    "topic": "Shakshouka",
+    "cuisine": "Ближневосточная",
+    "mood": "уютное",
+    "texture": "сочное",
+    "protein": "яйца",
+    "minutes": 25,
+    "effort": 1,
+    "cost": 1,
+    "ingredients": [
+      "яйца",
+      "томаты",
+      "лук",
+      "перец",
+      "оливковое масло"
+    ],
+    "items": [
+      {
+        "name": "яйца",
+        "amount": "4 шт."
+      },
+      {
+        "name": "томаты",
+        "amount": "400 г"
+      },
+      {
+        "name": "лук",
+        "amount": "1 шт."
+      },
+      {
+        "name": "перец",
+        "amount": "1 шт."
+      },
+      {
+        "name": "оливковое масло",
+        "amount": "1 ст. л."
+      }
+    ],
+    "steps": [
+      "Обжарьте лук и перец.",
+      "Добавьте томаты, тушите до густого соуса.",
+      "Сделайте углубления, вбейте яйца и готовьте под крышкой до полного схватывания."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/c65734536c505c5f.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg",
+      "author": "Calliopejen1",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Shakshuka_by_Calliopejen1.jpg",
+      "sha256": "ca883c8c010dedd6cadd14141bfba20f633e2248e638757d743b4668dca5ce01",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "chicken-soup",
+    "name": "Куриный суп",
+    "topic": "Chicken soup",
+    "cuisine": "Домашняя",
+    "mood": "уютное",
+    "texture": "сочное",
+    "protein": "мясо",
+    "minutes": 40,
+    "effort": 1,
+    "cost": 1,
+    "ingredients": [
+      "курица",
+      "бульон",
+      "морковь",
+      "картофель",
+      "лапша"
+    ],
+    "items": [
+      {
+        "name": "курица",
+        "amount": "250 г"
+      },
+      {
+        "name": "бульон",
+        "amount": "700 мл"
+      },
+      {
+        "name": "морковь",
+        "amount": "1 шт."
+      },
+      {
+        "name": "картофель",
+        "amount": "2 шт."
+      },
+      {
+        "name": "лапша",
+        "amount": "60 г"
+      }
+    ],
+    "steps": [
+      "Нагрейте бульон, добавьте нарезанную курицу и овощи.",
+      "Варите до готовности овощей и 74°C внутри курицы.",
+      "Добавьте лапшу и доведите до готовности."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/0c74ae57d285bcef.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chicken_Noodle_Soup.jpg",
+      "author": "Hoyabird8",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Chicken_Noodle_Soup.jpg",
+      "sha256": "fd3f4d30244f541a35dd7d0b6942977ca6ca598030f52cab162f7c8da9401894",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "salmon",
+    "name": "Запечённый лосось",
+    "topic": "Salmon as food",
+    "cuisine": "Европейская",
+    "mood": "лёгкое",
+    "texture": "нежное",
+    "protein": "рыба",
+    "minutes": 25,
+    "effort": 1,
+    "cost": 3,
+    "ingredients": [
+      "лосось",
+      "лимон",
+      "брокколи",
+      "оливковое масло"
+    ],
+    "items": [
+      {
+        "name": "лосось",
+        "amount": "300 г"
+      },
+      {
+        "name": "лимон",
+        "amount": "1/2 шт."
+      },
+      {
+        "name": "брокколи",
+        "amount": "250 г"
+      },
+      {
+        "name": "оливковое масло",
+        "amount": "1 ст. л."
+      }
+    ],
+    "steps": [
+      "Разогрейте духовку до 200°C.",
+      "Выложите рыбу и брокколи, добавьте лимон и масло.",
+      "Запекайте до 63°C в центре рыбы и мягкости овощей."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/791f395a3a99e38b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Oven-baked_teriyaki_salmon_with_vegetables.jpg",
+      "author": "HaJunkiyada",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Liat Portal for Foodie Disorder - Oven-baked teriyaki salmon with vegetables.jpg",
+      "sha256": "8d52192fc7ae9ce2d3de89338fba61555ed1827fd8e698b32bee1d7de8504b85",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "pizza",
+    "name": "Пицца Маргарита",
+    "topic": "Pizza Margherita",
+    "cuisine": "Итальянская",
+    "mood": "сытное",
+    "texture": "хрустящее",
+    "protein": "сыр",
+    "minutes": 30,
+    "effort": 2,
+    "cost": 2,
+    "ingredients": [
+      "тесто для пиццы",
+      "томаты",
+      "моцарелла",
+      "базилик"
+    ],
+    "items": [
+      {
+        "name": "тесто для пиццы",
+        "amount": "300 г"
+      },
+      {
+        "name": "томаты",
+        "amount": "200 г"
+      },
+      {
+        "name": "моцарелла",
+        "amount": "150 г"
+      },
+      {
+        "name": "базилик",
+        "amount": "10 г"
+      }
+    ],
+    "steps": [
+      "Раскатайте тесто, нанесите измельчённые томаты.",
+      "Добавьте моцареллу.",
+      "Выпекайте согласно инструкции к тесту, украсьте базиликом."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/7126abea52f8066d.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_(48701940197).jpg",
+      "author": "Bex Walton  from London, England",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "file": "Neapolitan_pizza_at_Trappica_(48701940197).jpg",
+      "sha256": "26ed518712d67cf6d2b2f32a24ce963365587d27d14649649a34cb5127584bc9",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "bolognese",
+    "name": "Спагетти болоньезе",
+    "topic": "Bolognese sauce",
+    "cuisine": "Итальянская",
+    "mood": "сытное",
+    "texture": "сочное",
+    "protein": "мясо",
+    "minutes": 40,
+    "effort": 2,
+    "cost": 2,
+    "ingredients": [
+      "паста",
+      "говядина",
+      "томаты",
+      "лук",
+      "морковь"
+    ],
+    "items": [
+      {
+        "name": "паста",
+        "amount": "180 г"
+      },
+      {
+        "name": "говядина",
+        "amount": "250 г"
+      },
+      {
+        "name": "томаты",
+        "amount": "300 г"
+      },
+      {
+        "name": "лук",
+        "amount": "1 шт."
+      },
+      {
+        "name": "морковь",
+        "amount": "1 шт."
+      }
+    ],
+    "steps": [
+      "Обжарьте нарезанные лук и морковь, добавьте фарш и доведите до 71°C.",
+      "Добавьте томаты, тушите 20 минут.",
+      "Отварите пасту и соедините с соусом."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/78a8390c8488d967.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tagliatelle_al_rag%C3%B9_(image_modified).jpg",
+      "author": "Ivan Vighetto",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "Tagliatelle_al_ragù_(image_modified).jpg",
+      "sha256": "d8a90018bc5ee8af3a7692640a4240083740550abd554043237d16f361969c90",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "pancakes",
+    "name": "Оладьи",
+    "topic": "Pancake",
+    "cuisine": "Домашняя",
+    "mood": "уютное",
+    "texture": "нежное",
+    "protein": "яйца",
+    "minutes": 20,
+    "effort": 1,
+    "cost": 1,
+    "ingredients": [
+      "мука",
+      "молоко",
+      "яйца",
+      "разрыхлитель",
+      "сливочное масло"
+    ],
+    "items": [
+      {
+        "name": "мука",
+        "amount": "160 г"
+      },
+      {
+        "name": "молоко",
+        "amount": "200 мл"
+      },
+      {
+        "name": "яйца",
+        "amount": "1 шт."
+      },
+      {
+        "name": "разрыхлитель",
+        "amount": "1 ч. л."
+      },
+      {
+        "name": "сливочное масло",
+        "amount": "10 г"
+      }
+    ],
+    "steps": [
+      "Смешайте муку, разрыхлитель, молоко и яйцо.",
+      "Выкладывайте тесто на смазанную сковороду.",
+      "Обжаривайте с обеих сторон до готовности."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/7ca50fd57af134a4.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
+      "author": "Mae Mu",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "file": "Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
+      "sha256": "79b5d7d20b68a5321ff8623f0bc7499bb45438b0770f0063679e75ed7617272e",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "hummus",
+    "name": "Хумус с питой",
+    "topic": "Hummus",
+    "cuisine": "Ближневосточная",
+    "mood": "лёгкое",
+    "texture": "нежное",
+    "protein": "растительное",
+    "minutes": 10,
+    "effort": 1,
+    "cost": 1,
+    "ingredients": [
+      "нут",
+      "тахини",
+      "лимон",
+      "чеснок",
+      "пита"
+    ],
+    "items": [
+      {
+        "name": "нут",
+        "amount": "240 г готового"
+      },
+      {
+        "name": "тахини",
+        "amount": "2 ст. л."
+      },
+      {
+        "name": "лимон",
+        "amount": "1/2 шт."
+      },
+      {
+        "name": "чеснок",
+        "amount": "1 зубчик"
+      },
+      {
+        "name": "пита",
+        "amount": "2 шт."
+      }
+    ],
+    "steps": [
+      "Измельчите нут с тахини, лимоном, чесноком и небольшим количеством воды.",
+      "Доведите до кремовой консистенции.",
+      "Подавайте с питой."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/ba38183e0699cd7b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg",
+      "author": "Beyrouthhh  at  English Wikipedia",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "file": "Lebanese_style_hummus.jpg",
+      "sha256": "8ef68e2e65191bb0b1382277187bc76d00c2c6d18e3dd7f1ab37c2ffc84c33f3",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "curry",
+    "name": "Курица карри",
+    "topic": "Chicken curry",
+    "cuisine": "Индийская",
+    "mood": "яркое",
+    "texture": "сочное",
+    "protein": "мясо",
+    "minutes": 35,
+    "effort": 2,
+    "cost": 2,
+    "ingredients": [
+      "курица",
+      "кокосовое молоко",
+      "карри",
+      "лук",
+      "рис"
+    ],
+    "items": [
+      {
+        "name": "курица",
+        "amount": "350 г"
+      },
+      {
+        "name": "кокосовое молоко",
+        "amount": "200 мл"
+      },
+      {
+        "name": "карри",
+        "amount": "1 ст. л."
+      },
+      {
+        "name": "лук",
+        "amount": "1 шт."
+      },
+      {
+        "name": "рис",
+        "amount": "150 г"
+      }
+    ],
+    "steps": [
+      "Отварите рис.",
+      "Обжарьте лук и курицу, добавьте карри и кокосовое молоко.",
+      "Тушите до 74°C внутри курицы, подавайте с рисом."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/4826ab980c470af8.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chicken_Curry_%26_Rice_(3).jpg",
+      "author": "SnapMeUp",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Chicken Curry & Rice (3).jpg",
+      "sha256": "a88cae96ee09d966161fa3e3a846d9ff06c11f81a0d90917a7f637960af721ba",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "miso",
+    "name": "Мисо-суп",
+    "topic": "Miso soup",
+    "cuisine": "Японская",
+    "mood": "лёгкое",
+    "texture": "сочное",
+    "protein": "растительное",
+    "minutes": 15,
+    "effort": 1,
+    "cost": 2,
+    "ingredients": [
+      "мисо-паста",
+      "тофу",
+      "водоросли",
+      "зелёный лук",
+      "бульон"
+    ],
+    "items": [
+      {
+        "name": "мисо-паста",
+        "amount": "2 ст. л."
+      },
+      {
+        "name": "тофу",
+        "amount": "150 г"
+      },
+      {
+        "name": "водоросли",
+        "amount": "5 г"
+      },
+      {
+        "name": "зелёный лук",
+        "amount": "20 г"
+      },
+      {
+        "name": "бульон",
+        "amount": "600 мл"
+      }
+    ],
+    "steps": [
+      "Нагрейте бульон с тофу и водорослями.",
+      "Разведите мисо небольшим количеством бульона.",
+      "Добавьте мисо и лук в суп, прогрейте без бурного кипения."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/9f2ff1bb971ceca5.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Miso_Soup_001.jpg",
+      "author": "Ocdp",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "file": "Miso_Soup_001.jpg",
+      "sha256": "f26820e905afc60a76170e87d9c2270145210ab31fa9c2cada80a27d7b7028e3",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "risotto",
+    "name": "Ризотто с грибами",
+    "topic": "Risotto",
+    "cuisine": "Итальянская",
+    "mood": "уютное",
+    "texture": "нежное",
+    "protein": "растительное",
+    "minutes": 35,
+    "effort": 3,
+    "cost": 2,
+    "ingredients": [
+      "рис",
+      "шампиньоны",
+      "лук",
+      "бульон",
+      "пармезан"
+    ],
+    "items": [
+      {
+        "name": "рис",
+        "amount": "180 г"
+      },
+      {
+        "name": "шампиньоны",
+        "amount": "200 г"
+      },
+      {
+        "name": "лук",
+        "amount": "1 шт."
+      },
+      {
+        "name": "бульон",
+        "amount": "600 мл"
+      },
+      {
+        "name": "пармезан",
+        "amount": "40 г"
+      }
+    ],
+    "steps": [
+      "Обжарьте лук с грибами, добавьте рис.",
+      "Постепенно подливайте горячий бульон, помешивая до мягкости риса.",
+      "Добавьте пармезан."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/8cace2c149eb54f2.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:-2019-12-22_Mushroom_Risotto_with_onion_and_herbs_finished_with_Parmesan_and_Mushroom,_Trimingham.JPG",
+      "author": "Kolforn   ( Kolforn )  \n I'd appreciate if you could mail me  (Kolforn@gmail.com)  if you want to use this picture out of the Wikimedia project scope. \n \n    \n        \n              This file is licensed under the  Creative Commons   Attribution-Share Alike 4.0 International  license.  \n  You are free:\n   to share  – to copy, distribute and transmit the work \n  to remix  – to adapt the work   \n Under the following conditions:\n   attribution  – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. \n  share alike  – If you remix, transform, or build upon the material, you must distribute your contributions under the  same or compatible license  as the original.      https://creativecommons.org/licenses/by-sa/4.0  CC BY-SA 4.0   Creative Commons Attribution-Share Alike 4.0   true  true",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "-2019-12-22 Mushroom Risotto with onion and herbs finished with Parmesan and Mushroom, Trimingham.JPG",
+      "sha256": "05467d8b6dc4901b2e34f4f0b6df9b51162334fb0c99eb8633dc7506a2c20fe1",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "burrito",
+    "name": "Буррито с фасолью",
+    "topic": "Burrito",
+    "cuisine": "Мексиканская",
+    "mood": "сытное",
+    "texture": "сочное",
+    "protein": "растительное",
+    "minutes": 20,
+    "effort": 1,
+    "cost": 1,
+    "ingredients": [
+      "тортилья",
+      "фасоль",
+      "рис",
+      "томаты",
+      "сыр"
+    ],
+    "items": [
+      {
+        "name": "тортилья",
+        "amount": "2 шт."
+      },
+      {
+        "name": "фасоль",
+        "amount": "200 г готовой"
+      },
+      {
+        "name": "рис",
+        "amount": "100 г"
+      },
+      {
+        "name": "томаты",
+        "amount": "1 шт."
+      },
+      {
+        "name": "сыр",
+        "amount": "50 г"
+      }
+    ],
+    "steps": [
+      "Отварите рис, прогрейте фасоль.",
+      "Выложите ингредиенты на тортильи и сверните.",
+      "Прогрейте на сухой сковороде."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/768a153a4a5d5802.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Burrito.JPG",
+      "author": "samuelfernandezrivera",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "file": "Burrito.JPG",
+      "sha256": "587ebf60881ec182b8d66a6ad86bcd7c9f858e66dbd7da890610f50510b30e28",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "ratatouille",
+    "name": "Рататуй",
+    "topic": "Ratatouille",
+    "cuisine": "Французская",
+    "mood": "лёгкое",
+    "texture": "сочное",
+    "protein": "растительное",
+    "minutes": 45,
+    "effort": 2,
+    "cost": 2,
+    "ingredients": [
+      "баклажан",
+      "кабачок",
+      "томаты",
+      "перец",
+      "оливковое масло"
+    ],
+    "items": [
+      {
+        "name": "баклажан",
+        "amount": "1 шт."
+      },
+      {
+        "name": "кабачок",
+        "amount": "1 шт."
+      },
+      {
+        "name": "томаты",
+        "amount": "3 шт."
+      },
+      {
+        "name": "перец",
+        "amount": "1 шт."
+      },
+      {
+        "name": "оливковое масло",
+        "amount": "2 ст. л."
+      }
+    ],
+    "steps": [
+      "Нарежьте овощи кружками.",
+      "Уложите в форму с измельчёнными томатами и маслом.",
+      "Запекайте при 190°C до мягкости."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/8960df911ea9e843.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ratatouille_home_cooked.jpg",
+      "author": "Jack145945",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "file": "Ratatouille_home_cooked.jpg",
+      "sha256": "49d56ac2fe01723daf52ad53efc2a438a4eb6e1145baa533cf72e0b7047d35fb",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "fish-taco",
+    "name": "Тако с рыбой",
+    "topic": "Fish taco",
+    "cuisine": "Мексиканская",
+    "mood": "яркое",
+    "texture": "свежее",
+    "protein": "рыба",
+    "minutes": 25,
+    "effort": 2,
+    "cost": 2,
+    "ingredients": [
+      "тортилья",
+      "треска",
+      "капуста",
+      "лайм",
+      "йогурт"
+    ],
+    "items": [
+      {
+        "name": "тортилья",
+        "amount": "4 шт."
+      },
+      {
+        "name": "треска",
+        "amount": "300 г"
+      },
+      {
+        "name": "капуста",
+        "amount": "100 г"
+      },
+      {
+        "name": "лайм",
+        "amount": "1 шт."
+      },
+      {
+        "name": "йогурт",
+        "amount": "60 г"
+      }
+    ],
+    "steps": [
+      "Обжарьте рыбу до 63°C внутри.",
+      "Нашинкуйте капусту, смешайте йогурт с лаймом.",
+      "Наполните тортильи."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/45db68caac504cf9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fish_taco-1.jpg",
+      "author": "Leo Chiou",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Fish taco-1.jpg",
+      "sha256": "a97c388db09de84f7f7a2e820c41a0bcdb20af032642c86c103b6a6626feba2b",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "falafel",
+    "name": "Фалафель",
+    "topic": "Falafel",
+    "cuisine": "Ближневосточная",
+    "mood": "яркое",
+    "texture": "хрустящее",
+    "protein": "растительное",
+    "minutes": 35,
+    "effort": 2,
+    "cost": 1,
+    "ingredients": [
+      "нут",
+      "лук",
+      "чеснок",
+      "мука",
+      "оливковое масло"
+    ],
+    "items": [
+      {
+        "name": "нут",
+        "amount": "250 г готового"
+      },
+      {
+        "name": "лук",
+        "amount": "1/2 шт."
+      },
+      {
+        "name": "чеснок",
+        "amount": "2 зубчика"
+      },
+      {
+        "name": "мука",
+        "amount": "2 ст. л."
+      },
+      {
+        "name": "оливковое масло",
+        "amount": "2 ст. л."
+      }
+    ],
+    "steps": [
+      "Измельчите нут, лук и чеснок, добавьте муку.",
+      "Сформируйте небольшие котлетки.",
+      "Обжарьте до румяной корочки с обеих сторон."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/aef665e968e8b7bb.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Falafels_2.jpg",
+      "author": "Popo le Chien",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Falafels_2.jpg",
+      "sha256": "8efddef64434bd9bff13a697063a855493ad49b9949e80ac0a3e24921b2bec43",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "coleslaw",
+    "name": "Коулслоу",
+    "topic": "Coleslaw",
+    "cuisine": "Американская",
+    "mood": "лёгкое",
+    "texture": "хрустящее",
+    "protein": "растительное",
+    "minutes": 10,
+    "effort": 1,
+    "cost": 1,
+    "ingredients": [
+      "капуста",
+      "морковь",
+      "йогурт",
+      "лимон"
+    ],
+    "items": [
+      {
+        "name": "капуста",
+        "amount": "250 г"
+      },
+      {
+        "name": "морковь",
+        "amount": "1 шт."
+      },
+      {
+        "name": "йогурт",
+        "amount": "100 г"
+      },
+      {
+        "name": "лимон",
+        "amount": "1/2 шт."
+      }
+    ],
+    "steps": [
+      "Нашинкуйте капусту, натрите морковь.",
+      "Смешайте йогурт и сок лимона.",
+      "Заправьте салат."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/7c4944a2b4beedf8.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:2015-12-20_Spitzkohlsalat_mit_M%C3%B6hren_anagoria.JPG",
+      "author": "Anagoria",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "file": "2015-12-20_Spitzkohlsalat_mit_Möhren_anagoria.JPG",
+      "sha256": "5d2d747c52c35f28bb37e9fd57cb70d26e746141fb3ac4e2f62a8ed039bfbfd7",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "grilled-cheese",
+    "name": "Горячий сэндвич с сыром",
+    "topic": "Grilled cheese",
+    "cuisine": "Американская",
+    "mood": "уютное",
+    "texture": "хрустящее",
+    "protein": "сыр",
+    "minutes": 12,
+    "effort": 1,
+    "cost": 1,
+    "ingredients": [
+      "хлеб",
+      "сыр",
+      "сливочное масло"
+    ],
+    "items": [
+      {
+        "name": "хлеб",
+        "amount": "4 ломтика"
+      },
+      {
+        "name": "сыр",
+        "amount": "100 г"
+      },
+      {
+        "name": "сливочное масло",
+        "amount": "15 г"
+      }
+    ],
+    "steps": [
+      "Положите сыр между ломтиками хлеба.",
+      "Смажьте внешние стороны маслом.",
+      "Обжарьте с обеих сторон до расплавления сыра."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/b512b2c19cd3768b.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Classic_Grilled_Cheese_Sandwich_(25791331763)_(cropped).jpg",
+      "author": "Willis Lam",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "file": "Classic_Grilled_Cheese_Sandwich_(25791331763)_(cropped).jpg",
+      "sha256": "e03199803d787317e82284b5fb2bbde06155705cf4c560955503f1e95e1235df",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "syrniki",
+    "name": "Сырники",
+    "topic": "Syrniki",
+    "cuisine": "Домашняя",
+    "mood": "уютное",
+    "texture": "нежное",
+    "protein": "сыр",
+    "minutes": 25,
+    "effort": 1,
+    "cost": 1,
+    "ingredients": [
+      "творог",
+      "яйца",
+      "мука",
+      "сливочное масло"
+    ],
+    "items": [
+      {
+        "name": "творог",
+        "amount": "400 г"
+      },
+      {
+        "name": "яйца",
+        "amount": "1 шт."
+      },
+      {
+        "name": "мука",
+        "amount": "60 г"
+      },
+      {
+        "name": "сливочное масло",
+        "amount": "15 г"
+      }
+    ],
+    "steps": [
+      "Смешайте творог, яйцо и муку.",
+      "Сформируйте небольшие сырники.",
+      "Обжарьте на умеренном огне до полной готовности."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/3c14a5080921e79e.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Syrniki6.jpg",
+      "author": "Tatyana Morozyuk, color processing by  Off-shell",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Syrniki6.jpg",
+      "sha256": "df2968ad19cd96be4210ed870f4f1746208005c09157258688a956d2d31af5dd",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "dumplings",
+    "name": "Пельмени",
+    "topic": "Pelmeni",
+    "cuisine": "Домашняя",
+    "mood": "сытное",
+    "texture": "нежное",
+    "protein": "мясо",
+    "minutes": 15,
+    "effort": 1,
+    "cost": 1,
+    "ingredients": [
+      "пельмени",
+      "сливочное масло",
+      "сметана"
+    ],
+    "items": [
+      {
+        "name": "пельмени",
+        "amount": "400 г"
+      },
+      {
+        "name": "сливочное масло",
+        "amount": "15 г"
+      },
+      {
+        "name": "сметана",
+        "amount": "50 г"
+      }
+    ],
+    "steps": [
+      "Вскипятите воду.",
+      "Отварите пельмени по инструкции на упаковке до полной готовности начинки.",
+      "Подавайте с маслом и сметаной."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/1ebbc74793e2e295.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Pelmeni_Russian.jpg",
+      "author": "Eugene Kim  @ Flickr",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "file": "Pelmeni_Russian.jpg",
+      "sha256": "4af8b0f028dd86172830452336340b81b730b8be774a2f35d0e08eea75f1bdbe",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "quinoa",
+    "name": "Боул с киноа",
+    "topic": "Quinoa",
+    "cuisine": "Европейская",
+    "mood": "лёгкое",
+    "texture": "свежее",
+    "protein": "растительное",
+    "minutes": 25,
+    "effort": 1,
+    "cost": 2,
+    "ingredients": [
+      "киноа",
+      "нут",
+      "огурец",
+      "томаты",
+      "лимон"
+    ],
+    "items": [
+      {
+        "name": "киноа",
+        "amount": "150 г"
+      },
+      {
+        "name": "нут",
+        "amount": "150 г готового"
+      },
+      {
+        "name": "огурец",
+        "amount": "1 шт."
+      },
+      {
+        "name": "томаты",
+        "amount": "2 шт."
+      },
+      {
+        "name": "лимон",
+        "amount": "1/2 шт."
+      }
+    ],
+    "steps": [
+      "Промойте и отварите киноа.",
+      "Нарежьте овощи.",
+      "Смешайте с нутом и киноа, заправьте лимоном."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/2107f3351e060630.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Quinoa_con_verduras_-_Quinoa_with_vegetables_(4977323782).jpg",
+      "author": "Lablascovegmenu  from London",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "file": "Quinoa con verduras - Quinoa with vegetables (4977323782).jpg",
+      "sha256": "2d60bdde84eaa6b3a18715d9ea6a9334788ff93f3029f9293b3fcee8d376f70d",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "yakisoba",
+    "name": "Якисоба",
+    "topic": "Yakisoba",
+    "cuisine": "Японская",
+    "mood": "яркое",
+    "texture": "сочное",
+    "protein": "мясо",
+    "minutes": 25,
+    "effort": 2,
+    "cost": 2,
+    "ingredients": [
+      "лапша",
+      "курица",
+      "капуста",
+      "морковь",
+      "соевый соус"
+    ],
+    "items": [
+      {
+        "name": "лапша",
+        "amount": "180 г"
+      },
+      {
+        "name": "курица",
+        "amount": "250 г"
+      },
+      {
+        "name": "капуста",
+        "amount": "100 г"
+      },
+      {
+        "name": "морковь",
+        "amount": "1 шт."
+      },
+      {
+        "name": "соевый соус",
+        "amount": "2 ст. л."
+      }
+    ],
+    "steps": [
+      "Отварите лапшу.",
+      "Обжарьте курицу до 74°C внутри, добавьте овощи.",
+      "Добавьте лапшу и соевый соус, прогрейте."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/bf2aa49c02b1fe5c.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Yakisoba_-_01.jpg",
+      "author": "Quercus acuta",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Yakisoba_-_01.jpg",
+      "sha256": "055f8db3088d67209aadef7b218e0f3bcaba58c8e8ba38590c6000fe6c517a90",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "caprese",
+    "name": "Капрезе",
+    "topic": "Caprese salad",
+    "cuisine": "Итальянская",
+    "mood": "лёгкое",
+    "texture": "свежее",
+    "protein": "сыр",
+    "minutes": 8,
+    "effort": 1,
+    "cost": 2,
+    "ingredients": [
+      "томаты",
+      "моцарелла",
+      "базилик",
+      "оливковое масло"
+    ],
+    "items": [
+      {
+        "name": "томаты",
+        "amount": "3 шт."
+      },
+      {
+        "name": "моцарелла",
+        "amount": "150 г"
+      },
+      {
+        "name": "базилик",
+        "amount": "10 г"
+      },
+      {
+        "name": "оливковое масло",
+        "amount": "1 ст. л."
+      }
+    ],
+    "steps": [
+      "Нарежьте томаты и моцареллу.",
+      "Выложите слоями, добавьте базилик.",
+      "Сбрызните маслом."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/640b7d3d005e5a2d.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Caprese-1_(tigher_crop).jpg",
+      "author": "Rainer Zenz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "Caprese-1_(tigher_crop).jpg",
+      "sha256": "ab11a6193b1274c79debb64dc4d5212c5ddd8202606e46e45801cb67c239ce3d",
+      "changes": "Scaled and converted to WebP"
+    }
+  },
+  {
+    "id": "buckwheat",
+    "name": "Гречка с грибами",
+    "topic": "Buckwheat",
+    "cuisine": "Домашняя",
+    "mood": "уютное",
+    "texture": "сочное",
+    "protein": "растительное",
+    "minutes": 25,
+    "effort": 1,
+    "cost": 1,
+    "ingredients": [
+      "гречка",
+      "шампиньоны",
+      "лук",
+      "сливочное масло"
+    ],
+    "items": [
+      {
+        "name": "гречка",
+        "amount": "150 г"
+      },
+      {
+        "name": "шампиньоны",
+        "amount": "200 г"
+      },
+      {
+        "name": "лук",
+        "amount": "1 шт."
+      },
+      {
+        "name": "сливочное масло",
+        "amount": "15 г"
+      }
+    ],
+    "steps": [
+      "Отварите гречку.",
+      "Обжарьте лук и грибы до готовности.",
+      "Смешайте с гречкой."
+    ],
+    "servings": 2,
+    "media": {
+      "path": "/assets/food/bcc540ea1dcb5fe9.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D1%80%D0%B5%D1%87%D0%B0%D0%BD%D0%B0_%D0%BA%D0%B0%D1%88%D0%B02.jpg",
+      "author": "Samurai2593",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Гречана каша2.jpg",
+      "sha256": "3b7a525a58ed79f1536295433dd9abfeaf5c17904fe210a25fa58009ca7a65b9",
+      "changes": "Scaled and converted to WebP"
+    }
   }
 ]

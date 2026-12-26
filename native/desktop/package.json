@@ -1,0 +1,37 @@
+{
+  "name": "choosable-desktop",
+  "version": "1.0.0",
+  "description": "Choosable desktop wrapper",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --publish never"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "trade.millennium.choosable",
+    "productName": "Choosable",
+    "files": [
+      "main.cjs",
+      "settings.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ]
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ]
+    }
+  }
+}
